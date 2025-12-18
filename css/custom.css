@@ -1,0 +1,643 @@
+/* 全局样式 */
+body {
+  background-color: #f5f5f5;
+  font-family: 'Microsoft YaHei', Arial, sans-serif;
+  color: #333;
+}
+
+/* 头部样式 */
+.header {
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  padding: 15px 0;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #dc3545;
+  text-decoration: none;
+}
+
+.logo-subtitle {
+  font-size: 0.9rem;
+  color: #6c757d;
+  margin-left: 10px;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+}
+
+.search-input {
+  border-radius: 20px 0 0 20px;
+  border: 1px solid #ced4da;
+  border-right: none;
+  padding: 8px 15px;
+  width: 300px;
+}
+
+.search-btn {
+  border-radius: 0 20px 20px 0;
+  background-color: #dc3545;
+  color: white;
+  border: 1px solid #dc3545;
+  padding: 8px 15px;
+}
+
+.search-btn:hover {
+  background-color: #c82333;
+  border-color: #bd2130;
+}
+
+/* 导航栏样式 */
+.main-nav {
+  background-color: #dc3545;
+  margin-top: 15px;
+}
+
+.main-nav .nav-link {
+  color: white;
+  font-weight: 500;
+  padding: 10px 20px;
+  transition: all 0.3s ease;
+}
+
+.main-nav .nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+}
+
+/* 轮播图样式 */
+.carousel-item {
+  height: 400px;
+  overflow: hidden;
+}
+
+.carousel-item img {
+  object-fit: cover;
+  height: 100%;
+}
+
+.carousel-caption {
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 20px;
+  border-radius: 8px;
+  bottom: 60px;
+}
+
+/* 分类标签样式 */
+.category-section {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.category-title {
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.category-tag {
+  display: inline-block;
+  background-color: #f8f9fa;
+  color: #6c757d;
+  padding: 6px 12px;
+  border-radius: 20px;
+  text-decoration: none;
+  margin: 5px;
+  transition: all 0.3s ease;
+  border: 1px solid #e9ecef;
+}
+
+.category-tag:hover {
+  background-color: #dc3545;
+  color: white;
+  border-color: #dc3545;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(220, 53, 69, 0.2);
+}
+
+/* 视频卡片样式 */
+.video-section {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.section-title {
+  font-weight: bold;
+  color: #333;
+  border-left: 4px solid #dc3545;
+  padding-left: 10px;
+}
+
+.view-more-btn {
+  background-color: transparent;
+  color: #dc3545;
+  border: 1px solid #dc3545;
+  border-radius: 4px;
+  padding: 6px 12px;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.view-more-btn:hover {
+  background-color: #dc3545;
+  color: white;
+}
+
+.video-card {
+  background-color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  margin-bottom: 20px;
+}
+
+.video-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+.video-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.video-card:hover img {
+  transform: scale(1.05);
+}
+
+.video-info {
+  padding: 12px;
+}
+
+.video-title {
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #333;
+  transition: color 0.3s ease;
+}
+
+.video-card:hover .video-title {
+  color: #dc3545;
+}
+
+.video-desc {
+  font-size: 0.9rem;
+  color: #6c757d;
+  margin-bottom: 0;
+}
+
+/* 右侧热门排行榜 */
+.hot-sidebar {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.hot-title {
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+}
+
+.hot-title i {
+  color: #dc3545;
+  margin-right: 10px;
+}
+
+.hot-item {
+  display: flex;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #f0f0f0;
+  transition: all 0.3s ease;
+}
+
+.hot-item:last-child {
+  border-bottom: none;
+}
+
+.hot-item:hover {
+  background-color: #f8f9fa;
+  padding-left: 10px;
+}
+
+.hot-rank {
+  width: 25px;
+  height: 25px;
+  background-color: #dc3545;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.hot-rank.top3 {
+  background-color: #dc3545;
+}
+
+.hot-rank.other {
+  background-color: #6c757d;
+}
+
+.hot-content h6 {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+/* 页脚样式 */
+.footer {
+  background-color: #343a40;
+  color: white;
+  padding: 30px 0;
+  margin-top: 30px;
+}
+
+.footer-nav {
+  margin-bottom: 20px;
+}
+
+.footer-nav a {
+  color: #adb5bd;
+  text-decoration: none;
+  margin: 0 10px;
+  transition: color 0.3s ease;
+}
+
+.footer-nav a:hover {
+  color: white;
+}
+
+.footer-info {
+  font-size: 0.9rem;
+  color: #adb5bd;
+}
+
+/* 电影详情页样式 */
+.movie-detail {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.movie-poster {
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.movie-poster img {
+  width: 100%;
+  height: auto;
+}
+
+.movie-info h1 {
+  color: #333;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.movie-meta {
+  margin-bottom: 20px;
+}
+
+.movie-meta span {
+  display: inline-block;
+  margin-right: 20px;
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+  color: #6c757d;
+}
+
+.movie-meta i {
+  color: #dc3545;
+  margin-right: 5px;
+}
+
+.meta-item {
+  display: inline-block;
+  margin-right: 20px;
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+  color: #6c757d;
+}
+
+.meta-label {
+  color: #333;
+  font-weight: 500;
+}
+
+/* 电影详情页演员信息样式 */
+.cast-item {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.cast-avatar {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border: 2px solid #dc3545;
+}
+
+.cast-name {
+  font-weight: 500;
+  margin-bottom: 3px;
+  font-size: 0.9rem;
+}
+
+.cast-role {
+  color: #6c757d;
+  font-size: 0.8rem;
+  margin-bottom: 0;
+}
+
+/* 视频缩略图样式 */
+.video-thumbnail {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.video-thumbnail img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.video-thumbnail:hover img {
+  transform: scale(1.05);
+}
+
+.video-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: white;
+  padding: 5px 10px;
+  font-size: 0.8rem;
+}
+
+.video-duration {
+  float: right;
+}
+
+.movie-description {
+  margin-bottom: 20px;
+  line-height: 1.8;
+}
+
+.movie-cast {
+  margin-bottom: 20px;
+}
+
+.cast-title {
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.cast-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.cast-list li {
+  display: inline-block;
+  margin-right: 15px;
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+}
+
+.play-btn {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.play-btn:hover {
+  background-color: #c82333;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(220, 53, 69, 0.3);
+}
+
+/* 表单样式 */
+.form-container {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 30px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  max-width: 600px;
+  margin: 30px auto;
+}
+
+.form-title {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+  font-weight: bold;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-label {
+  font-weight: 500;
+  color: #333;
+}
+
+.form-control:focus {
+  border-color: #dc3545;
+  box-shadow: 0 0 0 0.2rem rgba(220, 53, 69, 0.25);
+}
+
+.btn-primary {
+  background-color: #dc3545;
+  border-color: #dc3545;
+  padding: 10px 20px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #c82333;
+  border-color: #bd2130;
+  transform: translateY(-2px);
+}
+
+/* 后台管理样式 */
+.admin-sidebar {
+  background-color: #343a40;
+  color: white;
+  height: 100vh;
+  padding: 20px;
+}
+
+.admin-sidebar h2 {
+  font-size: 1.5rem;
+  margin-bottom: 30px;
+  text-align: center;
+  color: #dc3545;
+}
+
+.admin-menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.admin-menu li {
+  margin-bottom: 10px;
+}
+
+.admin-menu a {
+  color: #adb5bd;
+  text-decoration: none;
+  display: block;
+  padding: 10px 15px;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.admin-menu a:hover {
+  background-color: #dc3545;
+  color: white;
+}
+
+.admin-menu a.active {
+  background-color: #dc3545;
+  color: white;
+}
+
+.admin-content {
+  padding: 20px;
+}
+
+.admin-header {
+  background-color: #fff;
+  padding: 15px 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.admin-header h3 {
+  margin: 0;
+  color: #333;
+  font-size: 1.2rem;
+}
+
+.stats-card {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.stats-number {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #dc3545;
+  margin-bottom: 10px;
+}
+
+.stats-label {
+  color: #6c757d;
+  font-size: 0.9rem;
+}
+
+/* 表格样式 */
+.data-table {
+  background-color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.table thead th {
+  background-color: #f8f9fa;
+  border-bottom: 2px solid #dee2e6;
+  font-weight: 500;
+  color: #333;
+}
+
+.table tbody tr:hover {
+  background-color: #f8f9fa;
+}
+
+.action-btn {
+  padding: 4px 8px;
+  font-size: 0.8rem;
+  margin-right: 5px;
+  border-radius: 4px;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .carousel-item {
+    height: 250px;
+  }
+
+  .search-input {
+    width: 200px;
+  }
+
+  .video-card img {
+    height: 150px;
+  }
+
+  .movie-poster {
+    margin-bottom: 20px;
+  }
+
+  .admin-sidebar {
+    height: auto;
+    margin-bottom: 20px;
+  }
+}

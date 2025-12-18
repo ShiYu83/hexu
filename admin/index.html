@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>后台管理系统 - 光影视频</title>
+    <!-- 引入Bootstrap样式 -->
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <!-- 引入Font Awesome图标 -->
+    <link rel="stylesheet" href="../font-awesome-4.7.0/css/font-awesome.min.css">
+    <!-- 引入自定义样式 -->
+    <link rel="stylesheet" href="../css/custom.css">
+    <!-- 后台管理专用样式 -->
+    <style>
+        .admin-container {
+            display: flex;
+            min-height: 100vh;
+        }
+        
+        .admin-content {
+            flex: 1;
+            padding: 2rem;
+            background-color: #f8f9fa;
+        }
+        
+        .admin-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid #e9ecef;
+        }
+        
+        .admin-title {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #343a40;
+        }
+        
+        .admin-user-info {
+            display: flex;
+            align-items: center;
+        }
+        
+        .admin-user-info .fa-user {
+            margin-right: 0.5rem;
+        }
+        
+        .dashboard-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        
+        .stat-card {
+            background-color: #fff;
+            border-radius: 8px;
+            padding: 1.5rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,.1);
+            transition: all 0.3s ease;
+        }
+        
+        .stat-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 16px rgba(0,0,0,.15);
+        }
+        
+        .stat-icon {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+        
+        .stat-value {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #343a40;
+            margin-bottom: 0.5rem;
+        }
+        
+        .stat-label {
+            color: #6c757d;
+            font-size: 1rem;
+        }
+        
+        .stat-trend {
+            font-size: 0.9rem;
+            margin-top: 0.5rem;
+        }
+        
+        .stat-trend.positive {
+            color: #28a745;
+        }
+        
+        .stat-trend.negative {
+            color: #dc3545;
+        }
+        
+        .recent-activities {
+            background-color: #fff;
+            border-radius: 8px;
+            padding: 1.5rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,.1);
+        }
+        
+        .activity-item {
+            display: flex;
+            align-items: flex-start;
+            padding: 1rem 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        
+        .activity-item:last-child {
+            border-bottom: none;
+        }
+        
+        .activity-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: #e9ecef;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 1rem;
+            font-size: 1.2rem;
+        }
+        
+        .activity-content {
+            flex: 1;
+        }
+        
+        .activity-title {
+            font-weight: bold;
+            color: #343a40;
+            margin-bottom: 0.5rem;
+        }
+        
+        .activity-time {
+            color: #6c757d;
+            font-size: 0.9rem;
+        }
+        
+        .quick-actions {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+        
+        .action-card {
+            background-color: #fff;
+            border-radius: 8px;
+            padding: 1.5rem;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,.1);
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .action-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 16px rgba(0,0,0,.15);
+        }
+        
+        .action-icon {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+        
+        .action-title {
+            font-weight: bold;
+            color: #343a40;
+        }
+    </style>
+</head>
+<body>
+    <div class="admin-container">
+        <!-- 侧边导航栏 -->
+        <aside class="admin-sidebar">
+            <div class="sidebar-logo mb-4">
+                <h3><i class="fa fa-dashboard me-2"></i>管理控制台</h3>
+            </div>
+            
+            <ul class="admin-nav">
+                <li><a href="#"><i class="fa fa-tachometer me-2"></i>仪表盘</a></li>
+                <li><a href="./movie_management.html"><i class="fa fa-film me-2"></i>电影管理</a></li>
+                <li><a href="#"><i class="fa fa-television me-2"></i>电视剧管理</a></li>
+                <li><a href="#"><i class="fa fa-users me-2"></i>用户管理</a></li>
+                <li><a href="#"><i class="fa fa-commenting me-2"></i>评论管理</a></li>
+                <li><a href="#"><i class="fa fa-bar-chart me-2"></i>数据分析</a></li>
+                <li><a href="#"><i class="fa fa-cog me-2"></i>系统设置</a></li>
+                <li><a href="#"><i class="fa fa-question-circle me-2"></i>帮助中心</a></li>
+            </ul>
+        </aside>
+        
+        <!-- 主要内容区域 -->
+        <main class="admin-content">
+            <!-- 顶部导航栏 -->
+            <header class="admin-header">
+                <h1 class="admin-title">仪表盘</h1>
+                <div class="admin-user-info">
+                    <i class="fa fa-user-circle-o text-primary"></i>
+                    <span>管理员：张三</span>
+                    <a href="#" class="btn btn-outline-danger btn-sm ms-3">退出登录</a>
+                </div>
+            </header>
+            
+            <!-- 仪表盘统计数据 -->
+            <section class="dashboard-stats">
+                <div class="stat-card">
+                    <div class="stat-icon text-primary">
+                        <i class="fa fa-video-camera"></i>
+                    </div>
+                    <div class="stat-value">1,285</div>
+                    <div class="stat-label">总视频数</div>
+                    <div class="stat-trend positive">
+                        <i class="fa fa-arrow-up"></i> 12% 较上月
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon text-success">
+                        <i class="fa fa-users"></i>
+                    </div>
+                    <div class="stat-value">8,452</div>
+                    <div class="stat-label">总用户数</div>
+                    <div class="stat-trend positive">
+                        <i class="fa fa-arrow-up"></i> 8% 较上月
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon text-warning">
+                        <i class="fa fa-eye"></i>
+                    </div>
+                    <div class="stat-value">125,346</div>
+                    <div class="stat-label">总播放量</div>
+                    <div class="stat-trend positive">
+                        <i class="fa fa-arrow-up"></i> 18% 较上月
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon text-danger">
+                        <i class="fa fa-comments"></i>
+                    </div>
+                    <div class="stat-value">34,218</div>
+                    <div class="stat-label">总评论数</div>
+                    <div class="stat-trend negative">
+                        <i class="fa fa-arrow-down"></i> 2% 较上月
+                    </div>
+                </div>
+            </section>
+            
+            <!-- 快捷操作 -->
+            <section class="quick-actions">
+                <div class="action-card" onclick="window.location.href='./movie_management.html'">
+                    <div class="action-icon text-primary">
+                        <i class="fa fa-plus"></i>
+                    </div>
+                    <div class="action-title">添加电影</div>
+                </div>
+                
+                <div class="action-card" onclick="window.location.href='./movie_management.html'">
+                    <div class="action-icon text-success">
+                        <i class="fa fa-list"></i>
+                    </div>
+                    <div class="action-title">电影列表</div>
+                </div>
+                
+                <div class="action-card">
+                    <div class="action-icon text-warning">
+                        <i class="fa fa-user-plus"></i>
+                    </div>
+                    <div class="action-title">添加用户</div>
+                </div>
+                
+                <div class="action-card">
+                    <div class="action-icon text-danger">
+                        <i class="fa fa-bar-chart"></i>
+                    </div>
+                    <div class="action-title">查看报表</div>
+                </div>
+            </section>
+            
+            <!-- 最近活动 -->
+            <section class="recent-activities">
+                <h3 class="section-title mb-4">最近活动</h3>
+                <div class="activity-list">
+                    <div class="activity-item">
+                        <div class="activity-icon text-success">
+                            <i class="fa fa-plus"></i>
+                        </div>
+                        <div class="activity-content">
+                            <div class="activity-title">添加了新电影</div>
+                            <div class="activity-description">管理员添加了电影《复仇者联盟4：终局之战》</div>
+                            <div class="activity-time">2024-01-15 14:30:22</div>
+                        </div>
+                    </div>
+                    
+                    <div class="activity-item">
+                        <div class="activity-icon text-info">
+                            <i class="fa fa-edit"></i>
+                        </div>
+                        <div class="activity-content">
+                            <div class="activity-title">编辑了电影信息</div>
+                            <div class="activity-description">管理员更新了电影《绿巨人2》的简介</div>
+                            <div class="activity-time">2024-01-15 11:25:10</div>
+                        </div>
+                    </div>
+                    
+                    <div class="activity-item">
+                        <div class="activity-icon text-warning">
+                            <i class="fa fa-user-plus"></i>
+                        </div>
+                        <div class="activity-content">
+                            <div class="activity-title">新用户注册</div>
+                            <div class="activity-description">用户 "李四" 完成了注册</div>
+                            <div class="activity-time">2024-01-15 10:45:05</div>
+                        </div>
+                    </div>
+                    
+                    <div class="activity-item">
+                        <div class="activity-icon text-danger">
+                            <i class="fa fa-trash"></i>
+                        </div>
+                        <div class="activity-content">
+                            <div class="activity-title">删除了评论</div>
+                            <div class="activity-description">管理员删除了一条违规评论</div>
+                            <div class="activity-time">2024-01-14 16:30:45</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    
+    <!-- 引入Bootstrap JS文件 -->
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <!-- 引入jQuery -->
+    <script src="../jquery-3.6.0.min.js"></script>
+    <!-- 自定义JS -->
+    <script>
+        // 页面加载完成后执行
+        $(document).ready(function() {
+            // 侧边栏导航高亮
+            $('.admin-nav li a').click(function() {
+                $('.admin-nav li a').removeClass('active');
+                $(this).addClass('active');
+            });
+        });
+    </script>
+</body>
+</html>

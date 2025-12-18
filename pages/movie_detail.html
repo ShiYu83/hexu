@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>绿巨人2 - 光影视频</title>
+  <!-- 引入Bootstrap样式 -->
+  <link rel="stylesheet" href="../css/bootstrap.min.css">
+  <!-- 引入Font Awesome图标 -->
+  <link rel="stylesheet" href="../font-awesome-4.7.0/css/font-awesome.min.css">
+  <!-- 引入自定义样式 -->
+  <link rel="stylesheet" href="../css/custom.css">
+</head>
+
+<body>
+  <!-- 头部区域 -->
+  <header class="site-header">
+    <div class="container">
+      <div class="row align-items-center">
+        <!-- Logo和网站名称 -->
+        <div class="col-md-4">
+          <div class="logo-container">
+            <div class="logo-icon">
+              <i class="fa fa-film"></i>
+            </div>
+            <div>
+              <h1 class="site-title">光影视频</h1>
+              <p class="site-subtitle">LightShadow Video</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 搜索框 -->
+        <div class="col-md-5">
+          <div class="input-group">
+            <input type="text" class="form-control" placeholder="搜索电影、电视剧、演员...">
+            <button class="btn btn-danger" type="button">
+              <i class="fa fa-search"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- 用户操作按钮 -->
+        <div class="col-md-3 text-md-end">
+          <a href="./login.html" class="btn btn-outline-danger me-2">登录</a>
+          <a href="./register.html" class="btn btn-danger">注册</a>
+        </div>
+      </div>
+
+      <!-- 导航栏 -->
+      <nav class="main-nav navbar navbar-expand-lg navbar-light mt-3">
+        <div class="container-fluid">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link" href="../index.html">首页</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">电影</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">电视剧</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">动漫</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">综艺</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">纪录片</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">排行榜</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 电影详情区域 -->
+  <section class="movie-detail">
+    <div class="container">
+      <div class="row">
+        <!-- 电影海报 -->
+        <div class="col-md-4">
+          <img src="../images/01.png" alt="绿巨人2" class="img-fluid movie-poster">
+        </div>
+
+        <!-- 电影信息 -->
+        <div class="col-md-8">
+          <h1 class="movie-title">绿巨人2</h1>
+          <div class="movie-meta">
+            <span><i class="fa fa-film me-1"></i>科幻 / 动作 / 冒险</span>
+            <span><i class="fa fa-calendar me-1"></i>2008</span>
+            <span><i class="fa fa-star me-1 text-warning"></i>8.2分</span>
+            <span><i class="fa fa-clock-o me-1"></i>120分钟</span>
+          </div>
+
+          <div class="movie-description mt-4">
+            <h3><i class="fa fa-file-text-o me-2"></i>剧情简介</h3>
+            <p>漫威宇宙系列电影之一，讲述了布鲁斯·班纳在试图治愈自己变身绿巨人的过程中，必须面对新的威胁——憎恨，同时还要逃避军方的追捕。班纳在寻找治愈方法的同时，也在寻找内心的平静，希望能够控制自己体内的强大力量。</p>
+          </div>
+
+          <div class="movie-actions mt-5">
+            <a href="#" class="btn btn-danger btn-lg me-3">
+              <i class="fa fa-play-circle me-2"></i>立即播放
+            </a>
+            <a href="#" class="btn btn-outline-danger btn-lg me-3">
+              <i class="fa fa-plus-circle me-2"></i>加入收藏
+            </a>
+            <a href="#" class="btn btn-outline-danger btn-lg">
+              <i class="fa fa-share-alt me-2"></i>分享
+            </a>
+          </div>
+
+          <div class="movie-cast mt-5">
+            <h3><i class="fa fa-user-o me-2"></i>演职员表</h3>
+            <div class="row mt-3">
+              <div class="col-3 col-md-2">
+                <div class="cast-item">
+                  <img src="../images/13.jpg" alt="演员" class="img-fluid rounded-circle cast-avatar">
+                  <p class="cast-name mt-2">爱德华·诺顿</p>
+                  <p class="cast-role">饰 布鲁斯·班纳</p>
+                </div>
+              </div>
+              <div class="col-3 col-md-2">
+                <div class="cast-item">
+                  <img src="../images/13.jpg" alt="演员" class="img-fluid rounded-circle cast-avatar">
+                  <p class="cast-name mt-2">丽芙·泰勒</p>
+                  <p class="cast-role">饰 贝蒂·罗斯</p>
+                </div>
+              </div>
+              <div class="col-3 col-md-2">
+                <div class="cast-item">
+                  <img src="../images/13.jpg" alt="演员" class="img-fluid rounded-circle cast-avatar">
+                  <p class="cast-name mt-2">蒂姆·罗斯</p>
+                  <p class="cast-role">饰 埃米尔·布朗斯基</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 相关推荐区域 -->
+  <section class="related-movies bg-light py-5">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">相关推荐</h2>
+      </div>
+      <div class="row">
+        <div class="col-md-3 col-sm-6">
+          <div class="video-card">
+            <div class="video-thumbnail">
+              <img src="../images/02.png" alt="蚁人">
+              <div class="video-overlay">
+                <span class="video-duration">117分钟</span>
+              </div>
+            </div>
+            <div class="video-info">
+              <h3 class="video-title">蚁人</h3>
+              <p class="video-meta">科幻 | 动作 | 冒险</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 col-sm-6">
+          <div class="video-card">
+            <div class="video-thumbnail">
+              <img src="../images/03.png" alt="复仇者联盟">
+              <div class="video-overlay">
+                <span class="video-duration">142分钟</span>
+              </div>
+            </div>
+            <div class="video-info">
+              <h3 class="video-title">复仇者联盟</h3>
+              <p class="video-meta">科幻 | 动作 | 冒险</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 col-sm-6">
+          <div class="video-card">
+            <div class="video-thumbnail">
+              <img src="../images/04.png" alt="钢铁侠3">
+              <div class="video-overlay">
+                <span class="video-duration">130分钟</span>
+              </div>
+            </div>
+            <div class="video-info">
+              <h3 class="video-title">钢铁侠3</h3>
+              <p class="video-meta">科幻 | 动作 | 冒险</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 col-sm-6">
+          <div class="video-card">
+            <div class="video-thumbnail">
+              <img src="../images/05.png" alt="电影名称">
+              <div class="video-overlay">
+                <span class="video-duration">115分钟</span>
+              </div>
+            </div>
+            <div class="video-info">
+              <h3 class="video-title">电影名称</h3>
+              <p class="video-meta">类型 | 年份 | 评分</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 页脚区域 -->
+  <footer class="site-footer">
+    <div class="container">
+      <ul class="footer-links">
+        <li><a href="#">关于我们</a></li>
+        <li><a href="#">联系我们</a></li>
+        <li><a href="#">诚聘英才</a></li>
+        <li><a href="#">友情链接</a></li>
+        <li><a href="#">版权声明</a></li>
+        <li><a href="#">用户协议</a></li>
+        <li><a href="#">隐私政策</a></li>
+      </ul>
+      <div class="footer-info">
+        <p>&copy; 2024 光影视频网站 版权所有 | 作者：张三</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 引入Bootstrap JS文件 -->
+  <script src="../js/bootstrap.bundle.min.js"></script>
+  <!-- 引入jQuery -->
+  <script src="../jquery-3.6.0.min.js"></script>
+  <!-- 自定义JS -->
+  <script>
+    // 页面加载完成后执行
+    $(document).ready(function () {
+      // 视频卡片点击事件
+      $('.video-card').click(function () {
+        // 跳转到电影详情页
+        window.location.href = './movie_detail.html';
+      });
+    });
+  </script>
+</body>
+
+</html>

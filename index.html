@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>光影视频 - 首页</title>
+    <!-- 引入Bootstrap5样式 -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- 引入font-awesome图标库 -->
+    <link rel="stylesheet" href="font-awesome-4.7.0/css/font-awesome.min.css">
+    <!-- 引入自定义样式 -->
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+
+<body class="container my-3">
+    <!-- 头部区域 begin -->
+    <header class="header rounded">
+        <div class="container">
+            <div class="row">
+                <!-- Logo和网站名称 -->
+                <div class="col-md-6">
+                    <div class="logo-container">
+                        <a href="index.html" class="logo">光影视频</a>
+                        <span class="logo-subtitle">GuangYing Video</span>
+                    </div>
+                </div>
+                <!-- 搜索框 -->
+                <div class="col-md-6">
+                    <div class="search-bar justify-content-end">
+                        <input type="search" class="search-input" placeholder="搜索电影、电视剧">
+                        <button class="search-btn">
+                            <i class="fa fa-search"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!-- 导航栏 -->
+            <nav class="main-nav navbar navbar-expand-lg navbar-light mt-3">
+                <div class="container-fluid">
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav me-auto">
+                            <li class="nav-item">
+                                <a class="nav-link active" href="index.html">首页</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">电影</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">电视剧</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">动漫</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">综艺</a>
+                            </li>
+                        </ul>
+                        <ul class="navbar-nav">
+                            <li class="nav-item">
+                                <a class="nav-link" href="pages/login.html">登录</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="pages/register.html">注册</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <!-- 头部区域 end -->
+
+    <!-- 轮播图 begin -->
+    <section class="mt-3">
+        <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
+                    class="active"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"></button>
+            </div>
+            <div class="carousel-inner rounded">
+                <div class="carousel-item active">
+                    <img src="https://picsum.photos/id/1035/1200/400" class="d-block w-100" alt="轮播图1">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>最新热门电影推荐</h5>
+                        <p>享受高清流畅的观影体验</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://picsum.photos/id/1040/1200/400" class="d-block w-100" alt="轮播图2">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>经典电视剧回顾</h5>
+                        <p>重温那些年我们追过的经典剧集</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://picsum.photos/id/1041/1200/400" class="d-block w-100" alt="轮播图3">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>动漫新番推荐</h5>
+                        <p>最新最热门的动漫作品</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </section>
+    <!-- 轮播图 end -->
+
+    <!-- 视频分类 begin -->
+    <section class="category-section mt-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <h4 class="category-title">视频分类</h4>
+                    <div class="category-tags">
+                        <a href="#" class="category-tag">爱情</a>
+                        <a href="#" class="category-tag">动作</a>
+                        <a href="#" class="category-tag">喜剧</a>
+                        <a href="#" class="category-tag">惊悚</a>
+                        <a href="#" class="category-tag">恐怖</a>
+                        <a href="#" class="category-tag">悬疑</a>
+                        <a href="#" class="category-tag">科幻</a>
+                        <a href="#" class="category-tag">历史</a>
+                        <a href="#" class="category-tag">战争</a>
+                        <a href="#" class="category-tag">灾难</a>
+                        <a href="#" class="category-tag">动画</a>
+                        <a href="#" class="category-tag">纪录片</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- 视频分类 end -->
+
+    <!-- 主要内容区域 begin -->
+    <section class="row mt-4">
+        <!-- 左侧内容 -->
+        <div class="col-md-9">
+            <!-- 最新电影区域 -->
+            <div class="video-section">
+                <div class="section-header">
+                    <h3 class="section-title">最新电影</h3>
+                    <a href="#" class="view-more-btn">更多 <i class="fa fa-angle-right"></i></a>
+                </div>
+                <div class="row">
+                    <!-- 电影卡片 -->
+                    <div class="col-md-3 col-sm-6">
+                        <div class="video-card">
+                            <a href="pages/movie_detail.html">
+                                <img src="images/01.png" alt="绿巨人2">
+                            </a>
+                            <div class="video-info">
+                                <h5 class="video-title">绿巨人2</h5>
+                                <p class="video-desc">最帅绿巨人诺顿</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="video-card">
+                            <a href="pages/movie_detail.html">
+                                <img src="images/02.png" alt="蚁人">
+                            </a>
+                            <div class="video-info">
+                                <h5 class="video-title">蚁人</h5>
+                                <p class="video-desc">漫威宇宙第二阶段收官之作</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="video-card">
+                            <a href="pages/movie_detail.html">
+                                <img src="images/03.png" alt="复仇者联盟三部连看">
+                            </a>
+                            <div class="video-info">
+                                <h5 class="video-title">复仇者联盟三部连看</h5>
+                                <p class="video-desc">漫威英雄齐聚</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="video-card">
+                            <a href="pages/movie_detail.html">
+                                <img src="images/04.png" alt="钢铁侠3">
+                            </a>
+                            <div class="video-info">
+                                <h5 class="video-title">钢铁侠3</h5>
+                                <p class="video-desc">钢铁侠的崛起</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 最新电视剧区域 -->
+            <div class="video-section mt-4">
+                <div class="section-header">
+                    <h3 class="section-title">最新电视剧</h3>
+                    <a href="#" class="view-more-btn">更多 <i class="fa fa-angle-right"></i></a>
+                </div>
+                <div class="row">
+                    <!-- 电视剧卡片 -->
+                    <div class="col-md-3 col-sm-6">
+                        <div class="video-card">
+                            <a href="pages/movie_detail.html">
+                                <img src="images/06.png" alt="闪电侠">
+                            </a>
+                            <div class="video-info">
+                                <h5 class="video-title">闪电侠</h5>
+                                <p class="video-desc">宇宙快男大战思考者</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="video-card">
+                            <a href="pages/movie_detail.html">
+                                <img src="images/07.png" alt="西部世界">
+                            </a>
+                            <div class="video-info">
+                                <h5 class="video-title">西部世界</h5>
+                                <p class="video-desc">人工智能的终极复仇</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="video-card">
+                            <a href="pages/movie_detail.html">
+                                <img src="images/08.png" alt="河谷镇">
+                            </a>
+                            <div class="video-info">
+                                <h5 class="video-title">河谷镇</h5>
+                                <p class="video-desc">高颜值悬疑版绯闻女孩</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="video-card">
+                            <a href="pages/movie_detail.html">
+                                <img src="images/09.png" alt="权力的游戏">
+                            </a>
+                            <div class="video-info">
+                                <h5 class="video-title">权力的游戏</h5>
+                                <p class="video-desc">HBO奇幻史诗巨作</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 右侧热门排行榜 -->
+        <div class="col-md-3">
+            <!-- 热门电影 -->
+            <div class="hot-sidebar mb-4">
+                <h4 class="hot-title">
+                    <i class="fa fa-fire"></i>
+                    热门电影
+                </h4>
+                <div class="hot-list">
+                    <div class="hot-item">
+                        <span class="hot-rank top3">1</span>
+                        <div class="hot-content">
+                            <h6><a href="pages/movie_detail.html" class="text-decoration-none text-dark">老师好</a></h6>
+                        </div>
+                    </div>
+                    <div class="hot-item">
+                        <span class="hot-rank top3">2</span>
+                        <div class="hot-content">
+                            <h6><a href="pages/movie_detail.html" class="text-decoration-none text-dark">笑盗江湖</a></h6>
+                        </div>
+                    </div>
+                    <div class="hot-item">
+                        <span class="hot-rank top3">3</span>
+                        <div class="hot-content">
+                            <h6><a href="pages/movie_detail.html" class="text-decoration-none text-dark">流浪地球</a></h6>
+                        </div>
+                    </div>
+                    <div class="hot-item">
+                        <span class="hot-rank other">4</span>
+                        <div class="hot-content">
+                            <h6><a href="pages/movie_detail.html" class="text-decoration-none text-dark">人间喜剧</a></h6>
+                        </div>
+                    </div>
+                    <div class="hot-item">
+                        <span class="hot-rank other">5</span>
+                        <div class="hot-content">
+                            <h6><a href="pages/movie_detail.html" class="text-decoration-none text-dark">复仇者联盟3</a></h6>
+                        </div>
+                    </div>
+                    <div class="hot-item">
+                        <span class="hot-rank other">6</span>
+                        <div class="hot-content">
+                            <h6><a href="pages/movie_detail.html" class="text-decoration-none text-dark">一代宗师</a></h6>
+                        </div>
+                    </div>
+                    <div class="hot-item">
+                        <span class="hot-rank other">7</span>
+                        <div class="hot-content">
+                            <h6><a href="pages/movie_detail.html" class="text-decoration-none text-dark">叶问3</a></h6>
+                        </div>
+                    </div>
+                    <div class="hot-item">
+                        <span class="hot-rank other">8</span>
+                        <div class="hot-content">
+                            <h6><a href="pages/movie_detail.html" class="text-decoration-none text-dark">风中有朵雨做的云</a>
+                            </h6>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 热门电视剧 -->
+            <div class="hot-sidebar">
+                <h4 class="hot-title">
+                    <i class="fa fa-fire"></i>
+                    热门电视剧
+                </h4>
+                <div class="hot-list">
+                    <div class="hot-item">
+                        <span class="hot-rank top3">1</span>
+                        <div class="hot-content">
+                            <h6><a href="pages/movie_detail.html" class="text-decoration-none text-dark">仙剑奇侠传</a></h6>
+                        </div>
+                    </div>
+                    <div class="hot-item">
+                        <span class="hot-rank top3">2</span>
+                        <div class="hot-content">
+                            <h6><a href="pages/movie_detail.html" class="text-decoration-none text-dark">趁我们还年轻</a></h6>
+                        </div>
+                    </div>
+                    <div class="hot-item">
+                        <span class="hot-rank top3">3</span>
+                        <div class="hot-content">
+                            <h6><a href="pages/movie_detail.html" class="text-decoration-none text-dark">暖暖小时光</a></h6>
+                        </div>
+                    </div>
+                    <div class="hot-item">
+                        <span class="hot-rank other">4</span>
+                        <div class="hot-content">
+                            <h6><a href="pages/movie_detail.html" class="text-decoration-none text-dark">何人生还</a></h6>
+                        </div>
+                    </div>
+                    <div class="hot-item">
+                        <span class="hot-rank other">5</span>
+                        <div class="hot-content">
+                            <h6><a href="pages/movie_detail.html" class="text-decoration-none text-dark">权利游戏</a></h6>
+                        </div>
+                    </div>
+                    <div class="hot-item">
+                        <span class="hot-rank other">6</span>
+                        <div class="hot-content">
+                            <h6><a href="pages/movie_detail.html" class="text-decoration-none text-dark">遇见爱情</a></h6>
+                        </div>
+                    </div>
+                    <div class="hot-item">
+                        <span class="hot-rank other">7</span>
+                        <div class="hot-content">
+                            <h6><a href="pages/movie_detail.html" class="text-decoration-none text-dark">三生三世十里桃花</a>
+                            </h6>
+                        </div>
+                    </div>
+                    <div class="hot-item">
+                        <span class="hot-rank other">8</span>
+                        <div class="hot-content">
+                            <h6><a href="pages/movie_detail.html" class="text-decoration-none text-dark">诛仙</a></h6>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- 主要内容区域 end -->
+
+    <!-- 页脚区域 begin -->
+    <footer class="footer text-center rounded">
+        <div class="container">
+            <div class="footer-nav">
+                <a href="#">关于我们</a>
+                <a href="#">|</a>
+                <a href="#">联系我们</a>
+                <a href="#">|</a>
+                <a href="#">诚聘英才</a>
+                <a href="#">|</a>
+                <a href="#">友情链接</a>
+            </div>
+            <div class="footer-info">
+                <p>&copy; 2025 光影视频网站. All rights reserved. 作者：ZS25032301010 何旭</p>
+            </div>
+        </div>
+    </footer>
+    <!-- 页脚区域 end -->
+
+    <!-- 引入jQuery -->
+    <script src="jquery-3.6.0.min.js"></script>
+    <!-- 引入Bootstrap JS文件 -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <!-- 引入自定义JS -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
